@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Drzewo DOM – jQuery</title>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="container">
+  <div id="box">
+    <p class="text">Akapit <span>span 1</span></p>
+    <p class="text">Akapit <span>span 2</span></p>
+
+    <ul id="list">
+      <li>Element 1</li>
+      <li>Element 2
+        <ul>
+          <li>Pod 1</li>
+          <li>Pod 2</li>
+        </ul>
+      </li>
+      <li>Element 3</li>
+    </ul>
+
+    <a href="https://example.com">Link</a>
+  </div>
+</div>
+
+<br>
+
+<button id="parentBtn">Pokaż przodków</button>
+<button id="childrenBtn">Pokaż dzieci</button>
+
+<div id="output"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
